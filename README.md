@@ -19,9 +19,11 @@ Before using JSManager, ensure you have the following tools installed:
 - [httpx](https://github.com/projectdiscovery/httpx) - HTTP toolkit
 - [subjs](https://github.com/lc/subjs) - Fetches JavaScript files from webpages
 - [getJS](https://github.com/003random/getJS) - Extracts JavaScript files
-- [jscrawler](https://github.com/robre/jscrawler) - JavaScript file crawler
+- [jscrawler](https://github.com/rix4uni/jscrawler) - JavaScript file crawler
 - [jsluice](https://github.com/BishopFox/jsluice) - Extract URLs from JavaScript
 - [jq](https://stedolan.github.io/jq/) - JSON processor
+
+**Note: You don't have to install these tools if GarudRecon is installed in your system**
 
 ## Installation
 
